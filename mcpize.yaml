@@ -1,0 +1,16 @@
+version: 1
+name: lotus-haross-ema-rsi-bollinger-signal
+description: >-
+  Risk-capped EMA50 + Bollinger z20/RSI14 + ATR-gate entry signal, Decimal
+  position sizing, and fee-aware backtest on closed hourly OHLC candles.
+  Read-only analytics: places no orders, holds no keys, not financial advice,
+  edge not proven.
+runtime: python
+entry: server.py
+build:
+  install: pip install -r requirements.txt
+startCommand:
+  type: stdio
+  command: python server.py
+configSchema:
+  source: code
